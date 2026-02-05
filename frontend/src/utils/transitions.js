@@ -1,0 +1,6 @@
+export const transitions = {
+  CREATED: ["ORDER_ACCEPTED"],
+  ACCEPTED: ["AGENT_ASSIGNED"],
+  AGENT_ASSIGNED: ["ORDER_DELIVERED"],
+  DELIVERED: []
+};
